@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trend Digest — 2026年11月30日(月)</title>
+<style>
+  :root {
+    --bg: #faf9f6;
+    --card: #ffffff;
+    --ink: #1a1a1a;
+    --sub: #6b6b6b;
+    --line: #e8e5df;
+    --accent: #b45309;
+    --accent-soft: #fef3e2;
+    --star: #d97706;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161513;
+      --card: #1f1e1b;
+      --ink: #ece9e2;
+      --sub: #a09b91;
+      --line: #33312c;
+      --accent: #e8a04c;
+      --accent-soft: #2e2418;
+      --star: #e8a04c;
+    }
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg); color: var(--ink);
+    font-family: "Hiragino Sans", "Yu Gothic UI", "Noto Sans JP", -apple-system, sans-serif;
+    line-height: 1.75; padding: 32px 16px 64px;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  header { margin-bottom: 8px; }
+  .kicker { font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+  h1 { font-size: 28px; font-weight: 700; margin: 4px 0 2px; }
+  .date { color: var(--sub); font-size: 14px; }
+  .meta { color: var(--sub); font-size: 12.5px; margin-top: 10px; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+  h2 { font-size: 15px; letter-spacing: .12em; color: var(--sub); font-weight: 600; margin: 36px 0 14px; text-transform: uppercase; }
+  .item {
+    background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+    padding: 16px 18px; margin-bottom: 12px;
+  }
+  .top { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .stars { color: var(--star); font-size: 14px; letter-spacing: 2px; white-space: nowrap; }
+  .stars .off { opacity: .22; }
+  .title { font-size: 16.5px; font-weight: 700; }
+  .title a { color: var(--ink); text-decoration: none; }
+  .title a:hover { color: var(--accent); }
+  .orig { color: var(--sub); font-size: 12.5px; margin-top: 1px; }
+  .badges { display: flex; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
+  .badge {
+    font-size: 11.5px; color: var(--accent); background: var(--accent-soft);
+    border-radius: 99px; padding: 1px 10px; font-weight: 600;
+  }
+  .stat { font-size: 11.5px; color: var(--sub); padding: 1px 2px; }
+  .summary { margin-top: 8px; font-size: 14px; color: var(--ink); }
+  .related { margin-top: 6px; font-size: 13px; }
+  .related a { color: var(--accent); }
+  footer { margin-top: 44px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--sub); font-size: 12.5px; }
+</style>
+</head>
+<body><div class="wrap"><header><div class="kicker">Trend Digest</div><h1>今朝の技術トレンド</h1><div class="date">2026年11月30日(月)</div><div class="meta">収集ソース: Hacker News ・ はてなブックマーク ・ Techmeme ・ Zenn ・ 全17本 ・ ★★★=必読 ★★=読む価値あり ★=流し見でOK</div></header>
+<h2>必読 ★★★</h2>
+<div class="item"><div class="top"><span class="stars">★★★</span><span class="title"><a href="https://www.techmeme.com/261129/p12#a261129p12">OpenAI内部文書、ChatGPTの約15%が人生相談</a></span></div><div class="orig">Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ...</div><div class="badges"><span class="badge">Techmeme</span></div><div class="summary">OpenAIの内部文書として、ChatGPTの会話の約15%が人生相談にあたる内容だという数字が報じられたとNew York Timesが伝えている。利用の実態が、業務用途だけではないことを示す数字になる。</div></div>
+<div class="item"><div class="top"><span class="stars">★★★</span><span class="title"><a href="https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/">Nvidiaが海賊版の本を配布しAdobeと共有したと著者が主張</a></span></div><div class="orig">Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege</div><div class="badges"><span class="badge">Hacker News</span></div><div class="summary">Nvidiaが海賊版の書籍を配布し、それをAdobeとも共有していたと著者らが主張しているとTorrentFreakが報じた。AIの学習データを巡る著作権の争いの一つになる。</div></div>
+<div class="item"><div class="top"><span class="stars">★★★</span><span class="title"><a href="https://zenn.dev/karamage/articles/506ee10c5fdc59">ルールを増やすな、検証を自動化しろ</a></span></div><div class="orig">ルールを増やすな、検証を自動化しろ</div><div class="badges"><span class="badge">はてなブックマーク</span></div><div class="summary">CLAUDE.mdに禁止事項を書き足していく運用の問題を出発点に、ルールを増やすのではなく検証を自動化すべきだと主張している。禁止を書くだけでは守られないという実感が背景にある。</div></div>
+<h2>AI・LLM ★★</h2>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://github.com/google-antigravity/antigravity-cli/issues/1890">AntigravityのACP、custom-agentでトークンあたり4倍のクォータ消費</a></span></div><div class="orig">Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token</div><div class="badges"><span class="badge">Hacker News</span></div><div class="summary">Google AntigravityのCLIで、ACPのcustom-agentを使うとトークンあたりのクォータ消費が4倍になるという報告が起票された。利用枠の計算が想定と違うという指摘になる。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://arxiv.org/abs/2611.27425">TrojanMaxxing、重み空間プログラミングでVLMのバックドアを作る</a></span></div><div class="orig">TrojanMaxxing: One-shotting VLM backdoors with weight-space programming</div><div class="badges"><span class="badge">Hacker News</span></div><div class="summary">重み空間プログラミングを使って、視覚言語モデルにバックドアを一発で仕込めるという論文。重みを直接扱う手法が、攻撃側にも使えることを示す内容になる。</div><div class="related">関連: <a href="/archive/2026-11-03.html">11/03号: 重み空間プログラミング</a></div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://www.techmeme.com/261129/p11#a261129p11">Nvidia、ネオクラウドに顧客リストを要求</a></span></div><div class="orig">Sources: Nvidia asks neoclouds for lists of their customers and each o...</div><div class="badges"><span class="badge">Techmeme</span></div><div class="summary">Nvidiaが、GPUを供給するネオクラウド事業者に対して顧客リストと各顧客の利用状況を求めているとThe Informationが報じた。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://www.techmeme.com/261129/p10#a261129p10">Aschenbrenner氏のQ3レターが拡散</a></span></div><div class="orig">Leopold Aschenbrenner&#x27;s leaked Q3 letter goes viral</div><div class="badges"><span class="badge">Techmeme</span></div><div class="summary">Leopold Aschenbrenner氏のQ3レターが流出して広がっているとBusiness Insiderが報じた。内容への反応も含めて伝えている。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://zenn.dev/sunagaku/articles/muse-ni-zenbu-kakero">一人の男がMuseに全てかけた結果</a></span></div><div class="orig">一人の男がMuseに全てかけた結果｜活用事例・Tips・注意点まとめ</div><div class="badges"><span class="badge">はてなブックマーク</span></div><div class="summary">調べ物やタスク管理、開発までをMetaのMuseに任せた記録。活用事例とTips、注意点をまとめている。</div></div>
+<h2>開発・エンジニアリング ★★</h2>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://tech.every.tv/entry/2026/11/28/090000">ソフトウェアファクトリーと信頼</a></span></div><div class="orig">ソフトウェアファクトリーと信頼</div><div class="badges"><span class="badge">はてなブックマーク</span></div><div class="summary">エブリーのCTOが、ソフトウェアファクトリーを回す上で何を信頼の根拠にするかを論じている。エージェントに任せる範囲と、人間が確認する範囲の設計が主題になる。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://azukiazusa.dev/blog/mastra-factory-software-factory/">ソフトウェアファクトリーを構築するMastra Factoryを試す</a></span></div><div class="orig">ソフトウェアファクトリーを構築する Mastra Factory を試してみた</div><div class="badges"><span class="badge">はてなブックマーク</span></div><div class="summary">単体のコーディングエージェントと、IssueからPRマージまでを継続的に回すソフトウェアファクトリーの違いを踏まえ、Mastra Factoryを試している。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://speakerdeck.com/kazuho/http-no-saranaru-kousokuka-o-sasaeru-atarashii-fukusou-seigyo-gijutsu">HTTPの更なる高速化を支える新しい輻輳制御技術</a></span></div><div class="orig">HTTPの更なる高速化を支える新しい輻輳制御技術</div><div class="badges"><span class="badge">はてなブックマーク</span></div><div class="summary">H2Oの開発者による、HTTPの高速化を支える新しい輻輳制御技術の解説資料。何がボトルネックで、どう改善するのかを扱っている。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://arxiv.org/abs/2609.37693">FP64は欲しいもの、INT8は必要なもの、FP4/6/8は与えられたもの</a></span></div><div class="orig">FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have</div><div class="badges"><span class="badge">Hacker News</span></div><div class="summary">浮動小数点の精度と量子化を巡る論文。FP64が理想、INT8が実用、FP4/6/8が現実という整理で、数値精度のトレードオフを論じている。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://speakerdeck.com/fujiwara3/yapc-tokyo2026">すべてのものはパッチである</a></span></div><div class="orig">すべてのものはパッチである / YAPC::Tokyo2026</div><div class="badges"><span class="badge">はてなブックマーク</span></div><div class="summary">YAPC::Tokyo 2026の基調講演資料。ソフトウェアをパッチの積み重ねとして捉える視点を語っている。</div></div>
+<h2>そのほか ★</h2>
+<div class="item"><div class="top"><span class="stars">★<span class="off">★★</span></span><span class="title"><a href="https://www.watch.impress.co.jp/docs/topic/2158618.html">一億総“標的”時代、Googleアカウントを「高度な保護」で守る</a></span></div><div class="orig">一億総“標的”時代　Googleアカウントを「高度な保護」で死守する</div><div class="badges"><span class="badge">はてなブックマーク</span></div><div class="summary">Googleアカウントの「高度な保護」プログラムを使い、乗っ取りへの耐性を上げる方法を解説している。誰でも標的になりうる前提での設定になる。</div></div>
+<div class="item"><div class="top"><span class="stars">★<span class="off">★★</span></span><span class="title"><a href="https://www.nikkei.com/article/DGXZQOGN040C10U6A101C2000000/">米国で広がる「バックドアエコノミー」、AI時代に人間の価値が再び</a></span></div><div class="orig">米国で広がる「バックドアエコノミー」　AI時代、生身の人間に価値再び</div><div class="badges"><span class="badge">はてなブックマーク</span></div><div class="summary">米国で、AIでは代替できない部分を人間が担う「バックドアエコノミー」が広がっていると日経が報じた。就職難の実例を交えながら、生身の人間の価値が戻る可能性を論じている。</div></div>
+<div class="item"><div class="top"><span class="stars">★<span class="off">★★</span></span><span class="title"><a href="https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/">家族で共有する2段階認証コードという提案</a></span></div><div class="orig">Your family should have a shared two-factor authentication code</div><div class="badges"><span class="badge">Hacker News</span></div><div class="summary">家族で共有できる2段階認証コードを持つべきだという提案。緊急時に家族がアカウントへアクセスできるようにする設計を論じている。</div></div>
+<div class="item"><div class="top"><span class="stars">★<span class="off">★★</span></span><span class="title"><a href="https://posfie.com/@kalofollow/p/A3KLKTQ">光が遅すぎて困る話、半導体でも課題になる</a></span></div><div class="orig">光が遅すぎて困るという話、星間通信でのタイムラグがわかりやすいが、半導体周りでも課題になる</div><div class="badges"><span class="badge">はてなブックマーク</span></div><div class="summary">光の速さが遅すぎることが問題になるという話。星間通信のタイムラグが分かりやすい例だが、5GHz級のCPU内部でも配線の遅延が制約になるという指摘。</div></div>
+<footer><a href="https://trend-digest.pages.dev/">trend-digest.pages.dev</a> ・ <a href="/archive/">アーカイブ一覧</a> ・ Trend Digest ・ AIが収集・選別・要約 ・ 選別基準: AI/LLM優先 + 技術全般 ・ 備考: 11/30 06:57 JSTごろに収集（HNトップ・はてなIT・Techmeme・Zenn日次API）。4ソースとも取得できた。別の実行主体との競合があるため本文取得を最小限にし、見出しと要約で判断した項目がある（OpenAI内部文書、Nvidia海賊版、ルールと検証、Antigravity、TrojanMaxxing、ネオクラウド、Aschenbrenner、Muse、ファクトリー、HTTP、FP64、パッチ、Google高度な保護、バックドアエコノミー、2FA、光速）。<br>参考: <a href="https://zenn.dev/kkhys/articles/trends-digest">Zenn記事「Trend Digest」(kkhys氏)</a> の構成をアレンジ</footer></div></body></html>
