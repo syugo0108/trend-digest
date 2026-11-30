@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trend Digest — 2026年12月1日(火)</title>
+<style>
+  :root {
+    --bg: #faf9f6;
+    --card: #ffffff;
+    --ink: #1a1a1a;
+    --sub: #6b6b6b;
+    --line: #e8e5df;
+    --accent: #b45309;
+    --accent-soft: #fef3e2;
+    --star: #d97706;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161513;
+      --card: #1f1e1b;
+      --ink: #ece9e2;
+      --sub: #a09b91;
+      --line: #33312c;
+      --accent: #e8a04c;
+      --accent-soft: #2e2418;
+      --star: #e8a04c;
+    }
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg); color: var(--ink);
+    font-family: "Hiragino Sans", "Yu Gothic UI", "Noto Sans JP", -apple-system, sans-serif;
+    line-height: 1.75; padding: 32px 16px 64px;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  header { margin-bottom: 8px; }
+  .kicker { font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+  h1 { font-size: 28px; font-weight: 700; margin: 4px 0 2px; }
+  .date { color: var(--sub); font-size: 14px; }
+  .meta { color: var(--sub); font-size: 12.5px; margin-top: 10px; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+  h2 { font-size: 15px; letter-spacing: .12em; color: var(--sub); font-weight: 600; margin: 36px 0 14px; text-transform: uppercase; }
+  .item {
+    background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+    padding: 16px 18px; margin-bottom: 12px;
+  }
+  .top { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .stars { color: var(--star); font-size: 14px; letter-spacing: 2px; white-space: nowrap; }
+  .stars .off { opacity: .22; }
+  .title { font-size: 16.5px; font-weight: 700; }
+  .title a { color: var(--ink); text-decoration: none; }
+  .title a:hover { color: var(--accent); }
+  .orig { color: var(--sub); font-size: 12.5px; margin-top: 1px; }
+  .badges { display: flex; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
+  .badge {
+    font-size: 11.5px; color: var(--accent); background: var(--accent-soft);
+    border-radius: 99px; padding: 1px 10px; font-weight: 600;
+  }
+  .stat { font-size: 11.5px; color: var(--sub); padding: 1px 2px; }
+  .summary { margin-top: 8px; font-size: 14px; color: var(--ink); }
+  .related { margin-top: 6px; font-size: 13px; }
+  .related a { color: var(--accent); }
+  footer { margin-top: 44px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--sub); font-size: 12.5px; }
+</style>
+</head>
+<body><div class="wrap"><header><div class="kicker">Trend Digest</div><h1>今朝の技術トレンド</h1><div class="date">2026年12月1日(火)</div><div class="meta">収集ソース: Hacker News ・ はてなブックマーク ・ Techmeme ・ Zenn ・ 全17本 ・ ★★★=必読 ★★=読む価値あり ★=流し見でOK</div></header>
+<h2>必読 ★★★</h2>
+<div class="item"><div class="top"><span class="stars">★★★</span><span class="title"><a href="https://www.techmeme.com/261130/p45#a261130p45">Anthropicが暗号解読につながる量子アルゴリズムを発表へ</a></span></div><div class="orig">Source: Anthropic plans to announce a quantum algorithm that can break ...</div><div class="badges"><span class="badge">Techmeme</span></div><div class="summary">Anthropicが、既存の暗号を破りうる量子アルゴリズムを発表する予定だとThe Guardianが報じた。論文のタイトルが先に漏れているという指摘もあり、日本では平将明氏が政府に備えを要請したと報じられている。内容の正しさと実装可能性は未確認で、発表後に検証が必要になる。</div><div class="related">関連: <a href="https://twitter.com/justalexoki/status/2127397764250456277">論文タイトルの漏えい</a> / <a href="https://japan.cnet.com/article/35255575/">政府が備えを要請（CNET）</a></div></div>
+<div class="item"><div class="top"><span class="stars">★★★</span><span class="title"><a href="https://github.com/QuixiAI/nvdriver">Nvdriver、クリーンルームで作られたRust製Nvidiaカーネルドライバ</a></span></div><div class="orig">Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvi...</div><div class="badges"><span class="badge">Hacker News</span></div><div class="summary">NvidiaのGPU向けに、クリーンルーム方式で作られたオープンソースのRust製Linuxカーネルドライバが公開された。既存のプロプライエタリなドライバとは別の実装になる。</div></div>
+<div class="item"><div class="top"><span class="stars">★★★</span><span class="title"><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">Amodei氏「フロンティアの歩みを制御しなければ」Part 2</a></span></div><div class="orig">We Must Pace the Frontier, Part 2</div><div class="badges"><span class="badge">Hacker News</span></div><div class="summary">AnthropicのDario Amodei CEOが、AIのフロンティアを進める速さを制御すべきだという主張の続編を公開した。何を根拠に、どこで速度を落とすのかを論じている。</div></div>
+<h2>AI・LLM ★★</h2>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://weights-as-code.pages.dev/">Gemini 4が初期重みをコードで書いたLLMを作った</a></span></div><div class="orig">I built an LLM where Gemini 4 wrote the initial weights as code</div><div class="badges"><span class="badge">Hacker News</span></div><div class="summary">Gemini 4に初期重みをコードとして書かせ、そのまま動くLLMを組み立てたという試み。重みを生成物として扱う発想が主題になる。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://www.techmeme.com/261130/p40#a261130p40">OpenAI、超知能を人間が制御する原則を提案</a></span></div><div class="orig">OpenAI proposes principles to keep human control of superintelligence</div><div class="badges"><span class="badge">Techmeme</span></div><div class="summary">OpenAIが、超知能に対して人間の制御を保つための原則を提案した。何を人間が握り続けるべきかの指針を示す内容になる。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://www.techmeme.com/261130/p39#a261130p39">George Hotz氏、Astra 6.2などが自作を上回ったと発言</a></span></div><div class="orig">George Hotz says Astra 6.2, Gemini Neon, and Fable 5.2 outperformed hi...</div><div class="badges"><span class="badge">Techmeme</span></div><div class="summary">George Hotz氏が、Astra 6.2、Gemini Neon、Fable 5.2が自身の取り組みを上回ったと述べた。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://forest.watch.impress.co.jp/docs/news/2160294.html">Obsidianに公式コネクター、ClaudeやChatGPTと接続</a></span></div><div class="orig">ノートアプリ「Obsidian」に公式コネクター、「Claude」「ChatGPT」に繋げてAIの“知識”に</div><div class="badges"><span class="badge">はてなブックマーク</span></div><div class="summary">ノートアプリObsidianに公式コネクターが登場し、ClaudeやChatGPTなどのAIエージェントと接続できるようになったと窓の杜が報じた。ノートをAIの知識として渡せるようになる。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://www.watch.impress.co.jp/docs/news/2160456.html">Google、GeminiやAntigravityでアカウント全体停止は「ない」と説明</a></span></div><div class="orig">グーグル、GeminiやAntigravity利用でのアカウント全体停止は「ない」と説明</div><div class="badges"><span class="badge">はてなブックマーク</span></div><div class="summary">Googleが、GeminiやAntigravityの利用を理由にアカウント全体が停止されることはないと説明したとImpress Watchが報じた。前号で扱ったクォータ消費の指摘を受けた説明になる。</div><div class="related">関連: <a href="/archive/2026-11-30.html">11/30号: Antigravityのクォータ消費</a></div></div>
+<h2>開発・エンジニアリング ★★</h2>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://rtfeldman.com/roc-0.1.0">Roc 0.1.0、8年越しのリリース</a></span></div><div class="orig">Roc version 0.1.0, eight years in the making</div><div class="badges"><span class="badge">Hacker News</span></div><div class="summary">Roc言語が0.1.0に到達した。作者のRichard Feldman氏が、8年かけてここまで来た経緯と現在地を書いている。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://engineering.nature.global/entry/2026/11/30/162328">AIエージェントでCIのテストを速くし続ける</a></span></div><div class="orig">AIエージェントでCIのテストを速くし続ける</div><div class="badges"><span class="badge">はてなブックマーク</span></div><div class="summary">ネイチャーのエンジニアが、PR数の増加とテストの肥大化でCIが遅くなる問題に対して、AIエージェントでテストを速くし続ける取り組みを紹介している。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://speakerdeck.com/kazuhitogo/hitachi-it-yuzakai-to-fde-no-genzaichi-upcjpaa00050899">AIエージェントのためのオントロジーとFDEの現在地</a></span></div><div class="orig">AIエージェントのためのオントロジーとFDEの現在地</div><div class="badges"><span class="badge">はてなブックマーク</span></div><div class="summary">日立ITユーザー会での登壇資料。AIエージェントに業務を扱わせるためのオントロジーと、FDE（Forward Deployed Engineer）の現状を整理している。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://zenn.dev/nexta_/articles/3ed734d642d1a7">Claude Codeの回答が分からない問題、自分で直して聞くのが手応え</a></span></div><div class="orig">Claude Codeの回答が分からない問題、手応えがあったのは自分で直して「どこが違う？」と聞くことだった</div><div class="badges"><span class="badge">Zenn</span></div><div class="summary">Claude Codeの回答が理解できないとき、自分で手を入れてから「どこが違う？」と聞く方法が手応えがあったという記録。理解を諦めないための工夫になる。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://zenn.dev/watany/articles/c71f53f8c99002">AI Slop登壇を温かく見守るだけでいいのか</a></span></div><div class="orig">AI Slop登壇を、温かく見守ると状況が良くなるのだろうか</div><div class="badges"><span class="badge">Zenn</span></div><div class="summary">AIで生成しただけの薄い登壇（AI Slop）を温かく見守るだけで状況が良くなるのかを問うている。登壇の質と場の規範をどう保つかを論じている。</div></div>
+<h2>そのほか ★</h2>
+<div class="item"><div class="top"><span class="stars">★<span class="off">★★</span></span><span class="title"><a href="https://www.47news.jp/15309017.html">プロバイダー13社、メールアドレス30万件流出か</a></span></div><div class="orig">【速報】プロバイダー13社、メアド30万件流出か</div><div class="badges"><span class="badge">はてなブックマーク</span></div><div class="summary">インターネットイニシアティブ（IIJ）は、インターネットプロバイダーなど13事業者に提供するシステムが不正アクセスを受け、メールアドレス約30万件が流出した可能性があると発表した。</div></div>
+<div class="item"><div class="top"><span class="stars">★<span class="off">★★</span></span><span class="title"><a href="https://www.watch.impress.co.jp/docs/news/2160492.html">JR6社、長距離の磁気切符を2031年春に廃止</a></span></div><div class="orig">JR6社、長距離の磁気切符を2031年春廃止 「QRきっぷ」へ移行</div><div class="badges"><span class="badge">はてなブックマーク</span></div><div class="summary">JRの6社が、長距離の磁気切符を2031年春に廃止し、QRコードを使う「QRきっぷ」に移行すると発表したとImpress Watchが報じた。</div></div>
+<div class="item"><div class="top"><span class="stars">★<span class="off">★★</span></span><span class="title"><a href="https://hoshiaward.nikkei.co.jp/topic.html?id=post_261130">日経「星新一賞」が今期で終了</a></span></div><div class="orig">第14回 日経「星新一賞」公式ウェブサイト</div><div class="badges"><span class="badge">はてなブックマーク</span></div><div class="summary">2013年に始まった日経「星新一賞」が、今期をもって終了すると公式サイトで発表された。14回の開催で幕を下ろすことになる。</div></div>
+<div class="item"><div class="top"><span class="stars">★<span class="off">★★</span></span><span class="title"><a href="https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html">ジョージアのWaffle House、塩系空調で冷却エネルギー40%削減</a></span></div><div class="orig">Georgia Waffle House cuts cooling energy use 40% with new salt-based A...</div><div class="badges"><span class="badge">Hacker News</span></div><div class="summary">ジョージア州のWaffle Houseが、塩を使う新しい空調方式で冷却エネルギーを40%削減したとTechXploreが報じた。</div></div>
+<footer><a href="https://trend-digest.pages.dev/">trend-digest.pages.dev</a> ・ <a href="/archive/">アーカイブ一覧</a> ・ Trend Digest ・ AIが収集・選別・要約 ・ 選別基準: AI/LLM優先 + 技術全般 ・ 備考: 12/1 06:57 JSTごろに収集（HNトップ・はてなIT・Techmeme・Zenn日次API）。4ソースとも取得できた。別の実行主体との競合があるため本文取得を最小限にし、見出しと要約で判断した項目がある（Anthropicの暗号、Nvdriver、Amodei、重みをコードで、OpenAI原則、Hotz、Obsidian、Google説明、Roc、CI、オントロジー、AI Slop、IIJ、JR、星新一賞、Waffle House）。暗号解読の主張は未検証。<br>参考: <a href="https://zenn.dev/kkhys/articles/trends-digest">Zenn記事「Trend Digest」(kkhys氏)</a> の構成をアレンジ</footer></div></body></html>
