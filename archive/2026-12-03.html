@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trend Digest — 2026年12月3日(木)</title>
+<style>
+  :root {
+    --bg: #faf9f6;
+    --card: #ffffff;
+    --ink: #1a1a1a;
+    --sub: #6b6b6b;
+    --line: #e8e5df;
+    --accent: #b45309;
+    --accent-soft: #fef3e2;
+    --star: #d97706;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161513;
+      --card: #1f1e1b;
+      --ink: #ece9e2;
+      --sub: #a09b91;
+      --line: #33312c;
+      --accent: #e8a04c;
+      --accent-soft: #2e2418;
+      --star: #e8a04c;
+    }
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg); color: var(--ink);
+    font-family: "Hiragino Sans", "Yu Gothic UI", "Noto Sans JP", -apple-system, sans-serif;
+    line-height: 1.75; padding: 32px 16px 64px;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  header { margin-bottom: 8px; }
+  .kicker { font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+  h1 { font-size: 28px; font-weight: 700; margin: 4px 0 2px; }
+  .date { color: var(--sub); font-size: 14px; }
+  .meta { color: var(--sub); font-size: 12.5px; margin-top: 10px; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+  h2 { font-size: 15px; letter-spacing: .12em; color: var(--sub); font-weight: 600; margin: 36px 0 14px; text-transform: uppercase; }
+  .item {
+    background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+    padding: 16px 18px; margin-bottom: 12px;
+  }
+  .top { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .stars { color: var(--star); font-size: 14px; letter-spacing: 2px; white-space: nowrap; }
+  .stars .off { opacity: .22; }
+  .title { font-size: 16.5px; font-weight: 700; }
+  .title a { color: var(--ink); text-decoration: none; }
+  .title a:hover { color: var(--accent); }
+  .orig { color: var(--sub); font-size: 12.5px; margin-top: 1px; }
+  .badges { display: flex; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
+  .badge {
+    font-size: 11.5px; color: var(--accent); background: var(--accent-soft);
+    border-radius: 99px; padding: 1px 10px; font-weight: 600;
+  }
+  .stat { font-size: 11.5px; color: var(--sub); padding: 1px 2px; }
+  .summary { margin-top: 8px; font-size: 14px; color: var(--ink); }
+  .related { margin-top: 6px; font-size: 13px; }
+  .related a { color: var(--accent); }
+  footer { margin-top: 44px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--sub); font-size: 12.5px; }
+</style>
+</head>
+<body><div class="wrap"><header><div class="kicker">Trend Digest</div><h1>今朝の技術トレンド</h1><div class="date">2026年12月3日(木)</div><div class="meta">収集ソース: Hacker News ・ はてなブックマーク ・ Techmeme ・ Zenn ・ 全17本 ・ ★★★=必読 ★★=読む価値あり ★=流し見でOK</div></header>
+<h2>必読 ★★★</h2>
+<div class="item"><div class="top"><span class="stars">★★★</span><span class="title"><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">NSA、ポスト量子暗号への即時移行を勧告</a></span></div><div class="orig">NSA advises immediate transition to post-quantum cryptography</div><div class="badges"><span class="badge">Hacker News</span></div><div class="summary">NSAが、国家の保護のためにポスト量子暗号へ直ちに移行するよう勧告した。Filippo Valsorda氏が内容を噛み砕いて解説しており、NSA・CISA・ONCDはAI企業の発表が影響する領域についても声明を出している。前号までの格子の成果を受けた動きとみられる。</div><div class="related">関連: <a href="https://words.filippo.io/nsa-advisory/">Filippo Valsorda氏の解説</a> / <a href="https://www.techmeme.com/261202/p33#a261202p33">NSA/CISA/ONCDの声明</a></div></div>
+<div class="item"><div class="top"><span class="stars">★★★</span><span class="title"><a href="https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880">Nvidia、SpaceXと組んでデータセンターを宇宙へ</a></span></div><div class="orig">Nvidia Partners with SpaceX to Launch Datacenters into Space</div><div class="badges"><span class="badge">Hacker News</span></div><div class="summary">NvidiaがSpaceXと提携し、データセンターを宇宙に打ち上げる計画を発表したとThe Next Platformが報じた。</div></div>
+<div class="item"><div class="top"><span class="stars">★★★</span><span class="title"><a href="https://deepmind.google/models/gemma/cellgemma/">DeepMind、がん治療の探索を加速するCellGemma</a></span></div><div class="orig">CellGemma – Model built to help accelerate discovery of new cancer the...</div><div class="badges"><span class="badge">Hacker News</span></div><div class="summary">DeepMindが、新しいがん治療法の発見を加速するためのモデル「CellGemma」を公開した。</div></div>
+<h2>AI・LLM ★★</h2>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://www.dwarkesh.com/p/no-internal-external-gap">AnthropicとOpenAIは秘密の内部モデルを公開すべき</a></span></div><div class="orig">Anthropic and OpenAI should release their secret internal models</div><div class="badges"><span class="badge">Hacker News</span></div><div class="summary">AnthropicやOpenAIが社内だけで使っているモデルを公開すべきだという主張。外部に出しているモデルとの差が、議論の前提を歪めていると論じている。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://www.techmeme.com/261202/p35#a261202p35">Meta、数百億ドル規模の取引に接近</a></span></div><div class="orig">Sources: Meta nears deals, each potentially worth tens of billions</div><div class="badges"><span class="badge">Techmeme</span></div><div class="summary">Metaが、それぞれ数百億ドル規模になりうる複数の取引に近づいているとBloombergが報じた。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://wirelesswire.jp/2026/12/95023/">アプリがすべて生成されるOS、AIはOSそのものを変えた</a></span></div><div class="orig">アプリがすべて生成されるOS。AIはついにOSそのものを変えてしまった</div><div class="badges"><span class="badge">はてなブックマーク</span></div><div class="summary">必要なアプリをインストールするのではなく、その場で生成して使うOSという考え方を論じている。ソフトウェアの配布と利用の前提が変わる可能性を扱う。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://note.com/profkoichirito/n/n9a424deffb7e">「AIが大学を壊している」に大学教員として答える</a></span></div><div class="orig">「AIが大学を壊している」という話に、大学教員として答える</div><div class="badges"><span class="badge">はてなブックマーク</span></div><div class="summary">AIが大学を壊しているという議論に対して、大学教員の立場から応答している。何が問題で、何が問題でないのかを整理している。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://qiita.com/01rabbit/items/7f4f6e41d6f72eb910c8">軍事科学ハンドブック50章をClaudeに読ませてスキル9本に</a></span></div><div class="orig">軍事科学のハンドブック全50章をClaudeに読ませて、セキュリティ運用のスキル9本にしてみた</div><div class="badges"><span class="badge">はてなブックマーク</span></div><div class="summary">軍事科学のハンドブック50章をClaudeに読ませ、セキュリティ運用のためのスキル9本にまとめたという試み。長い資料をどう実務で使える形にするかを扱っている。</div></div>
+<h2>開発・エンジニアリング ★★</h2>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://marcarea.com/weblog/2026/11/04/ai-and-me">フリーランスのWeb開発の終わり</a></span></div><div class="orig">The end of freelance web development</div><div class="badges"><span class="badge">Hacker News</span></div><div class="summary">AIの普及でフリーランスのWeb開発の仕事が成り立たなくなっていくという実感を書いた記事。何が変わったのかを具体的に振り返っている。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://forest.watch.impress.co.jp/docs/news/2161046.html">LaravelのRust版が登場、PHP版の18倍のスループット</a></span></div><div class="orig">人気フレームワーク「Laravel」にRust版が登場、PHP版の18倍のスループット／型システムを生かした安全な設計</div><div class="badges"><span class="badge">はてなブックマーク</span></div><div class="summary">人気フレームワークLaravelのRust版が登場し、PHP版の18倍のスループットを達成したと窓の杜が報じた。型システムを生かした安全な設計を狙っている。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://zenn.dev/koukyosyumei/articles/c12422d128b9c6">AIにバイナリを直接編集させたら-O3より速く、Lean 4で正しさも証明</a></span></div><div class="orig">AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話</div><div class="badges"><span class="badge">Zenn</span></div><div class="summary">AIにバイナリを直接編集させたところ、コンパイラの-O3最適化より速くなり、その正しさをLean 4で証明できたという報告。生成と検証を組み合わせた例になる。</div><div class="related">関連: <a href="/archive/2026-11-22.html">11/22号: Leanでの検証</a></div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://zenn.dev/aishift/articles/7246500ac3064f">LLMアプリケーション評価のアンチパターン7選</a></span></div><div class="orig">LLMアプリケーション評価のアンチパターン7選</div><div class="badges"><span class="badge">Zenn</span></div><div class="summary">LLMアプリケーションの評価でありがちなアンチパターンを7つ挙げている。何を測ってはいけないのかを整理している。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7">フロントもバックもなくなる、プロダクトエンジニアの時代</a></span></div><div class="orig">フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話</div><div class="badges"><span class="badge">Zenn</span></div><div class="summary">AIの進展でフロントエンドとバックエンドの境界が薄くなり、プロダクト全体を見るエンジニアが求められるという主張。</div></div>
+<h2>そのほか ★</h2>
+<div class="item"><div class="top"><span class="stars">★<span class="off">★★</span></span><span class="title"><a href="https://internet.watch.impress.co.jp/docs/yajiuma/2161098.html">インド版Kindleストア、突然のサービス終了</a></span></div><div class="orig">インド版Kindleストア、突然のサービス終了発表。購入済みコンテンツはどうなる？</div><div class="badges"><span class="badge">はてなブックマーク</span></div><div class="summary">インド版のKindleストアが突然サービス終了を発表したとImpress Watchが報じた。購入済みコンテンツの扱いが焦点になっている。</div></div>
+<div class="item"><div class="top"><span class="stars">★<span class="off">★★</span></span><span class="title"><a href="https://www.techmeme.com/261202/p32#a261202p32">TwitchのCEOが退任へ</a></span></div><div class="orig">Twitch CEO Dan Clancy says he plans to step down</div><div class="badges"><span class="badge">Techmeme</span></div><div class="summary">TwitchのDan Clancy CEOが、4年近く務めた後に退任する意向を示したとKotakuが報じた。</div></div>
+<div class="item"><div class="top"><span class="stars">★<span class="off">★★</span></span><span class="title"><a href="https://www.techmeme.com/261202/p38#a261202p38">カリフォルニア州、Kalshiを提訴</a></span></div><div class="orig">California sues Kalshi, saying it violates state penal law</div><div class="badges"><span class="badge">Techmeme</span></div><div class="summary">カリフォルニア州が、Kalshiが州の刑法に違反しているとして提訴したとReutersが報じた。</div></div>
+<div class="item"><div class="top"><span class="stars">★<span class="off">★★</span></span><span class="title"><a href="https://nou-yunyun.hatenablog.com/entry/2026/12/02/150000">馬喰町駅の事件で、犯行の瞬間を捉えたかのようなAI画像が拡散</a></span></div><div class="orig">馬喰町駅での女性の突き落とし事件について、犯行の瞬間を捉えたかのようなAI画像が拡散していた</div><div class="badges"><span class="badge">はてなブックマーク</span></div><div class="summary">11月29日に起きた馬喰町駅の事件について、犯行の瞬間を捉えたかのようなAI生成画像が拡散していたと指摘されている。事実と生成物の区別が問われる事例になる。</div></div>
+<footer><a href="https://trend-digest.pages.dev/">trend-digest.pages.dev</a> ・ <a href="/archive/">アーカイブ一覧</a> ・ Trend Digest ・ AIが収集・選別・要約 ・ 選別基準: AI/LLM優先 + 技術全般 ・ 備考: 12/3 06:57 JSTごろに収集（HNトップ・はてなIT・Techmeme・Zenn日次API）。4ソースとも取得できた。別の実行主体との競合があるため本文取得を最小限にし、見出しと要約で判断した項目がある（NSA勧告、Nvidia/SpaceX、CellGemma、Dwarkesh、Meta、OS、大学、軍事ハンドブック、フリーランス、Laravel、バイナリ編集、評価、プロダクト、Kindle、Twitch、Kalshi、AI画像）。<br>参考: <a href="https://zenn.dev/kkhys/articles/trends-digest">Zenn記事「Trend Digest」(kkhys氏)</a> の構成をアレンジ</footer></div></body></html>
