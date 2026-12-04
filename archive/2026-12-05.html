@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trend Digest — 2026年12月5日(土)</title>
+<style>
+  :root {
+    --bg: #faf9f6;
+    --card: #ffffff;
+    --ink: #1a1a1a;
+    --sub: #6b6b6b;
+    --line: #e8e5df;
+    --accent: #b45309;
+    --accent-soft: #fef3e2;
+    --star: #d97706;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161513;
+      --card: #1f1e1b;
+      --ink: #ece9e2;
+      --sub: #a09b91;
+      --line: #33312c;
+      --accent: #e8a04c;
+      --accent-soft: #2e2418;
+      --star: #e8a04c;
+    }
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg); color: var(--ink);
+    font-family: "Hiragino Sans", "Yu Gothic UI", "Noto Sans JP", -apple-system, sans-serif;
+    line-height: 1.75; padding: 32px 16px 64px;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  header { margin-bottom: 8px; }
+  .kicker { font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+  h1 { font-size: 28px; font-weight: 700; margin: 4px 0 2px; }
+  .date { color: var(--sub); font-size: 14px; }
+  .meta { color: var(--sub); font-size: 12.5px; margin-top: 10px; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+  h2 { font-size: 15px; letter-spacing: .12em; color: var(--sub); font-weight: 600; margin: 36px 0 14px; text-transform: uppercase; }
+  .item {
+    background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+    padding: 16px 18px; margin-bottom: 12px;
+  }
+  .top { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .stars { color: var(--star); font-size: 14px; letter-spacing: 2px; white-space: nowrap; }
+  .stars .off { opacity: .22; }
+  .title { font-size: 16.5px; font-weight: 700; }
+  .title a { color: var(--ink); text-decoration: none; }
+  .title a:hover { color: var(--accent); }
+  .orig { color: var(--sub); font-size: 12.5px; margin-top: 1px; }
+  .badges { display: flex; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
+  .badge {
+    font-size: 11.5px; color: var(--accent); background: var(--accent-soft);
+    border-radius: 99px; padding: 1px 10px; font-weight: 600;
+  }
+  .stat { font-size: 11.5px; color: var(--sub); padding: 1px 2px; }
+  .summary { margin-top: 8px; font-size: 14px; color: var(--ink); }
+  .related { margin-top: 6px; font-size: 13px; }
+  .related a { color: var(--accent); }
+  footer { margin-top: 44px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--sub); font-size: 12.5px; }
+</style>
+</head>
+<body><div class="wrap"><header><div class="kicker">Trend Digest</div><h1>今朝の技術トレンド</h1><div class="date">2026年12月5日(土)</div><div class="meta">収集ソース: Hacker News ・ はてなブックマーク ・ Techmeme ・ Zenn ・ 全17本 ・ ★★★=必読 ★★=読む価値あり ★=流し見でOK</div></header>
+<h2>必読 ★★★</h2>
+<div class="item"><div class="top"><span class="stars">★★★</span><span class="title"><a href="https://an.dywa.ng/ecc.html">AIはNSAが2015年から知っていた暗号攻撃を再発見したのか</a></span></div><div class="orig">Did AI rediscover a cryptographic attack NSA had known since 2015?</div><div class="badges"><span class="badge">Hacker News</span></div><div class="summary">AIが見つけたとされる暗号攻撃が、NSAが2015年から把握していたものと同じではないかという分析。Bitcoinは暗号解読への懸念から5万ドルを割り、2年ぶりの安値をつけている。何が新しい発見で何が既知なのかは、まだ整理されていない。</div><div class="related">関連: <a href="https://www.techmeme.com/261204/p27#a261204p27">Bitcoinが5万ドル割れ（CNBC）</a> / <a href="https://www.gotpqc.com">Got PQC?（耐量子対応の状況）</a></div></div>
+<div class="item"><div class="top"><span class="stars">★★★</span><span class="title"><a href="https://www.rakuten-sec.co.jp/web/info/info20261204-02.html">楽天証券、情報漏えいの第3報と原因を公表</a></span></div><div class="orig">お客様情報漏えいに関する経緯と今後の対応について（第3報）</div><div class="badges"><span class="badge">はてなブックマーク</span></div><div class="summary">楽天証券が情報漏えいについて第3報を公開した。検証環境に未加工の本番データを置いていたこと、WAFの設定漏れを突かれてSQLインジェクションで侵入されたことが原因だとしている。11月17日の第1報から、経緯と原因がここで整理された形になる。</div><div class="related">関連: <a href="https://www.techno-edge.net/article/2026/12/04/5908.html">原因の解説（テクノエッジ）</a></div></div>
+<div class="item"><div class="top"><span class="stars">★★★</span><span class="title"><a href="https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/">米国の銀行が社会保障番号を広告大手と共有している</a></span></div><div class="orig">US banks are sharing Social Security numbers with advertising giants</div><div class="badges"><span class="badge">Hacker News</span></div><div class="summary">米国の銀行が、利用者の社会保障番号を広告大手と共有しているという調査結果。フォームに入力して送信しなくてもデータが集められる仕組みにも触れている。</div></div>
+<h2>AI・LLM ★★</h2>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://www.techno-edge.net/article/2026/12/04/5897.html">AIエージェントの限界を決めるのは「頼む側の野心」</a></span></div><div class="orig">AIエージェントの限界を決めるのは「頼む側の野心」　Claude Code開発者が説く、10倍の目標と検証の作り方</div><div class="badges"><span class="badge">はてなブックマーク</span></div><div class="summary">Claude Codeの開発に関わるAddy Osmani氏が、エージェントの成果は頼む側の目標設定で決まると説いている。10倍の目標を置き、その検証をどう作るかを論じている。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://www.techmeme.com/261204/p28#a261204p28">Anthropic共同創業者、Claudeの学習計算量は過大評価されている</a></span></div><div class="orig">An Anthropic co-founder says people overestimate Claude&#x27;s training compute</div><div class="badges"><span class="badge">Techmeme</span></div><div class="summary">Anthropicの共同創業者Sam McCandlish氏が、人々はClaudeの学習に使われた計算量を過大評価していると述べた。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://www.techmeme.com/261204/p30#a261204p30">Anthropic、OpenAIのperplexity公開に応答</a></span></div><div class="orig">Responding to OpenAI releasing its models&#x27; &quot;perplexity&quot;, Anthropic sha...</div><div class="badges"><span class="badge">Techmeme</span></div><div class="summary">OpenAIがモデルのperplexityを公開したことに対して、AnthropicのJared Kaplan氏が自社の見解を示した。指標の意味と使い方を巡るやり取りになっている。</div><div class="related">関連: <a href="/archive/2026-11-23.html">11/23号: OpenAIがperplexityを公開</a></div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://www.techmeme.com/261204/p35#a261204p35">YouTube、AI生成音楽のサブスク印税を打ち切り</a></span></div><div class="orig">YouTube cuts off subscription royalties for AI-made music</div><div class="badges"><span class="badge">Techmeme</span></div><div class="summary">YouTubeが、AIで作られた音楽についてサブスクリプションからの印税支払いを打ち切るとFinancial Timesが報じた。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://togetter.com/li/2778513">理系学部生は「月1000円のAIに負けている」とどう折り合うか</a></span></div><div class="orig">世の中の理系学部生は「どれだけ頑張っても月1000円のAIに何もかも負けている」という事実にどう折り合いをつけているのか？</div><div class="badges"><span class="badge">はてなブックマーク</span></div><div class="summary">月1,000円ほどのAIに、努力しても太刀打ちできないという感覚を理系学部生がどう受け止めているかを集めた投稿。学ぶ意味をどう置き直すかが論点になっている。</div></div>
+<h2>開発・エンジニアリング ★★</h2>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://zenn.dev/finatext/articles/5f8e8dc8a4bc41">コーディングエージェントのハーネスは自作せよ</a></span></div><div class="orig">コーディングエージェントのハーネスは自作せよ（このように）</div><div class="badges"><span class="badge">Zenn</span></div><div class="summary">コーディングエージェントのハーネスを自前で作るべきだという主張と、その作り方の具体例。既製のものを使う場合との違いを扱っている。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1">Antigravityで始めるエージェントスウォーム開発（前編）</a></span></div><div class="orig">Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか</div><div class="badges"><span class="badge">Zenn</span></div><div class="summary">Google Antigravityでエージェントのスウォーム（群れ）を作る方法の前編。なぜスウォームが必要なのかと、/swarmで何ができるかを説明している。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://www.noemamag.com/intellectual-debt-after-generative-ai/">生成AI後の「知的負債」</a></span></div><div class="orig">Intellectual Debt After Generative AI</div><div class="badges"><span class="badge">Hacker News</span></div><div class="summary">生成AIに頼ることで、理解しないまま借りを作る「知的負債」が積み上がるという論考。何を借りているのかを自覚することが主題になる。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/">GCPのAIアラートが10時間遅れて、取り立てに回された話</a></span></div><div class="orig">Google sent me to collections: GCP&#x27;s 20-min AI alert fired 10h late</div><div class="badges"><span class="badge">Hacker News</span></div><div class="summary">GCPで20分の猶予を想定したAIアラートが10時間遅れて発火し、その間に料金が膨らんで外部の取り立てに回されたという報告。監視と課金の設計の問題として読める。</div></div>
+<div class="item"><div class="top"><span class="stars">★★<span class="off">★</span></span><span class="title"><a href="https://zenn.dev/ntk221/articles/7ee645d6176432">Podのメモリはrequests=limitsにしろと偉い人が言っていた</a></span></div><div class="orig">Pod のメモリについては requests = limits にしろって偉い人が言ってました</div><div class="badges"><span class="badge">Zenn</span></div><div class="summary">KubernetesのPodでメモリのrequestsとlimitsを同じ値にすべき理由を整理している。なぜそうするのかを、運用の観点から説明している。</div></div>
+<h2>そのほか ★</h2>
+<div class="item"><div class="top"><span class="stars">★<span class="off">★★</span></span><span class="title"><a href="https://www.techmeme.com/261204/p32#a261204p32">TSMC、追加で1,000億ドルの投資を発表</a></span></div><div class="orig">TSMC announces another $100B investment at the groundbreaking ceremony</div><div class="badges"><span class="badge">Techmeme</span></div><div class="summary">TSMCが、起工式の場でさらに1,000億ドルの投資を発表したとCNBCが報じた。</div></div>
+<div class="item"><div class="top"><span class="stars">★<span class="off">★★</span></span><span class="title"><a href="https://www.techmeme.com/261204/p33#a261204p33">9人のBitcoin Core開発者がBIPを起草中</a></span></div><div class="orig">Nine Bitcoin Core developers say they are working to draft Bitcoin Imp...</div><div class="badges"><span class="badge">Techmeme</span></div><div class="summary">9人のBitcoin Core開発者が、改善提案（BIP）の起草を進めているとThe Blockが報じた。</div></div>
+<div class="item"><div class="top"><span class="stars">★<span class="off">★★</span></span><span class="title"><a href="https://hnjobs.mathieularose.com/">HN Jobs Trends、求人傾向を可視化</a></span></div><div class="orig">HN Jobs Trends</div><div class="badges"><span class="badge">Hacker News</span></div><div class="summary">Hacker Newsの求人投稿を集計し、技術や職種の傾向を時系列で可視化したサイト。どんなスキルが求められているかの推移を見られる。</div></div>
+<div class="item"><div class="top"><span class="stars">★<span class="off">★★</span></span><span class="title"><a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/">ChromeがHTTPS接続を安全に保つ取り組み</a></span></div><div class="orig">Keeping HTTPS Connections Safe in Chrome</div><div class="badges"><span class="badge">Hacker News</span></div><div class="summary">Googleが、ChromeでHTTPS接続の安全性を保つための取り組みを解説している。</div></div>
+<footer><a href="https://trend-digest.pages.dev/">trend-digest.pages.dev</a> ・ <a href="/archive/">アーカイブ一覧</a> ・ Trend Digest ・ AIが収集・選別・要約 ・ 選別基準: AI/LLM優先 + 技術全般 ・ 備考: 12/5 06:57 JSTごろに収集（HNトップ・はてなIT・Techmeme・Zenn日次API）。4ソースとも取得できた。別の実行主体との競合があるため本文取得を最小限にし、見出しと要約で判断した項目がある（暗号攻撃の再発見、楽天証券、銀行のSSN、Osmani、McCandlish、Kaplan、YouTube、学部生、ハーネス、スウォーム、知的負債、GCP、Pod、TSMC、BIP、HN Jobs、Chrome）。暗号の件は何が新しい発見か未確定。<br>参考: <a href="https://zenn.dev/kkhys/articles/trends-digest">Zenn記事「Trend Digest」(kkhys氏)</a> の構成をアレンジ</footer></div></body></html>
